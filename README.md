@@ -1,4 +1,4 @@
-hey!  i'm arushi, currently a sophomore at bennett university, greater noida
+hey!  i'm arushi, currently a student at bennett university, greater noida
 
 <!---
 arushii7/arushii7 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
